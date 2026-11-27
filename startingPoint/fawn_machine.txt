@@ -1,0 +1,73 @@
+Script started on 2026-11-10 21:27:54+03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="188" LINES="46"]
+                                                                                                                                                                                            ]0;kali@kali: ~/Documents/HTB/startingPoint[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~/Documents/HTB/startingPoint[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hI[4mI[24m[4mI[24m[38;5;244mP=10.129.113.145[39m[16D[4mI[39m[4mP[24m[4mI[4mP[39m[4m=[24m[24mI[24mP[24m=[39m1[39m0[39m.[39m1[39m2[38;5;244m2[38;5;244m9[38;5;244m.[38;5;244m1[38;5;244m1[38;5;244m3[38;5;244m.[38;5;244m1[38;5;244m4[38;5;244m5[39m[10D[39m9[39m [39m [39m [39m [39m [39m [39m [39m [39m [9D[38;5;244m.113.145[39m[8D[39m.[39m1[39m1[39m4[39m [39m [39m [39m .55[?1l>[?2004l
+                                                                                                                                                                                            ]0;kali@kali: ~/Documents/HTB/startingPoint
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~/Documents/HTB/startingPoint[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hn[4mn[24m[4mn[24m[38;5;244mmap $IP[39m[4mn[39m[4mm[24m[24m[36mn[24m[36mm[39m[36mn[36mm[36ma[39m[39m[4mn[39m[4mm[39m[4ma[24m[4ma[39m[4mp[24m[24m[36mn[24m[36mm[24m[36ma[24m[36mp[39m[36mp[36m [39m[36mp[39m[39m [39m-[39m [39m [32m-[39m[38;5;244ma $IP[39m[32m-[32ms[39m[39m [39m [39m [39m [32ms[32ms[39m[32ms[32ms[39m[32ms[39m[39m [32ms[39m[39m [32ms[32mS[39m[32mS[32m [39m[32mS[39m[39m -[32m-[39m[32m-[32ms[39m[32ms[32mC[39m[32mC[32m [39m[32mC[39m[39m -[32m-[39m[32m-[32ms[39m[32ms[32mV[39m[32mV[32m [39m[32mV[39m[39m -[32m-[39m[32m-[32mT[39m[32mT[32m4[39m[32m4[32m [39m[32m4[39m[39m $IP[32m4[32m [39m $IP[32m4[39m[39m - $IP[32m-[39m[32m-[32mA[39m $IP[?1l>[?2004l
+Starting Nmap 7.99 ( https://nmap.org ) at 2026-11-10 21:30 +0300
+Nmap scan report for 10.129.114.55
+Host is up (0.27s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+21/tcp open  ftp     vsftpd 3.0.3
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_-rw-r--r--    1 0        0              32 Jun 04  2021 flag.txt
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to ::ffff:10.10.16.160
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      At session startup, client count was 4
+|      vsFTPd 3.0.3 - secure, fast, stable
+|_End of status
+Device type: general purpose
+Running: Linux 5.X
+OS CPE: cpe:/o:linux:linux_kernel:5
+OS details: Linux 5.0 - 5.14
+Network Distance: 2 hops
+Service Info: OS: Unix
+
+TRACEROUTE (using port 1025/tcp)
+HOP RTT       ADDRESS
+1   143.86 ms 10.10.16.1
+2   73.09 ms  10.129.114.55
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 17.02 seconds
+                                                                                                                                                                                            ]0;kali@kali: ~/Documents/HTB/startingPoint
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~/Documents/HTB/startingPoint[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004hf[4mf[24m[4mf[24m[38;5;244mc -d 1380[39m[9D[4mf[39m[4mt[24m[38;5;244mc[38;5;244m [38;5;244m-[38;5;244md[38;5;244m [38;5;244m1[38;5;244m3[38;5;244m8[38;5;244m0[39m[9D[24mf[24mt[39mp[39m [39m [39m [39m [39m [39m [39m [39m [8D[36mf[36mt[36mp[39m[36mp[36m [39m[36mp[39m[39m $IP[?1l>[?2004l
+Connected to 10.129.114.55.
+220 (vsFTPd 3.0.3)
+Name (10.129.114.55:kali): anonymous
+331 Please specify the password.
+Password: 
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> ls
+229 Entering Extended Passive Mode (|||44247|)
+150 Here comes the directory listing.
+-rw-r--r--    1 0        0              32 Jun 04  2021 flag.txt
+226 Directory send OK.
+ftp> cat flag.txt
+?Invalid command.
+ftp> get flag.txt
+local: flag.txt remote: flag.txt
+229 Entering Extended Passive Mode (|||46093|)
+150 Opening BINARY mode data connection for flag.txt (32 bytes).
+  0% |                                                                                                                                               |     0        0.00 KiB/s    --:-- ETA100% |***********************************************************************************************************************************************|    32        0.43 KiB/s    00:00 ETA
+226 Transfer complete.
+32 bytes received in 00:00 (0.06 KiB/s)
+ftp> exit
+221 Goodbye.
+                                                                                                                                                                                            ]0;kali@kali: ~/Documents/HTB/startingPoint
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~/Documents/HTB/startingPoint[0m[32m]
+└─[1m[32m[34m$[0m[34m[39m [K[?1h=[?2004he[4me[24m[4me[24m[38;5;244mxit[39m[4me[39m[4mx[24m[24m[36me[24m[36mx[39m[36me[36mx[36mi[39m[39m[4me[39m[4mx[39m[4mi[24m[4mi[39m[4mt[24m[24m[36me[24m[36mx[24m[36mi[24m[36mt[39m[?1l>[?2004l
+
+Script done on 2026-11-10 21:32:35+03:00 [COMMAND_EXIT_CODE="0"]
